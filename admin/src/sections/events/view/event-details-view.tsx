@@ -13,6 +13,7 @@ import Select from '@mui/material/Select';
 import Divider from '@mui/material/Divider';
 import MenuItem from '@mui/material/MenuItem';
 import TextField from '@mui/material/TextField';
+import Container from '@mui/material/Container';
 import InputLabel from '@mui/material/InputLabel';
 import Typography from '@mui/material/Typography';
 import DialogTitle from '@mui/material/DialogTitle';
@@ -21,7 +22,6 @@ import DialogContent from '@mui/material/DialogContent';
 import DialogActions from '@mui/material/DialogActions';
 import FormControlLabel from '@mui/material/FormControlLabel';
 import CircularProgress from '@mui/material/CircularProgress';
-import Container from '@mui/material/Container';
 
 import { useRouter } from 'src/routes/hooks';
 
@@ -33,8 +33,8 @@ import { DashboardContent } from 'src/layouts/dashboard';
 import { Label } from 'src/components/label';
 import { Iconify } from 'src/components/iconify';
 
-import { WeddingTemplate } from '../templated/wedding-template';
 import { getTemplateComponent } from '../templated';
+import { WeddingTemplate } from '../templated/wedding-template';
 
 // ----------------------------------------------------------------------
 

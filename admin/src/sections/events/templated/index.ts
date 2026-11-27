@@ -1,6 +1,8 @@
+import { withDesign } from './themed-invite';
+import { CosmicTemplate } from './cosmic-template';
 import { WeddingTemplate } from './wedding-template';
 import { CinematicGoldTemplate } from './cinematic-gold-template';
-import { CosmicTemplate } from './cosmic-template';
+import { sampleEvent, sampleFields, INVITE_THEMES } from './invite-themes';
 
 export type TemplateRegistryItem = {
   key: string;
@@ -18,7 +20,7 @@ export type TemplateRegistryItem = {
 export const TEMPLATE_REGISTRY: TemplateRegistryItem[] = [
   {
     key: 'wedding-template',
-    name: 'Wedding Invitation Template',
+    name: 'Garden Party Vows',
     component: WeddingTemplate,
     defaultFields: [
       { identifier: 'title', value: 'The Wedding of Liam & Olivia', type: 'text' },
@@ -46,7 +48,7 @@ export const TEMPLATE_REGISTRY: TemplateRegistryItem[] = [
   },
   {
     key: 'cinematic-gold-template',
-    name: 'Cinematic Gold Template',
+    name: 'Golden Reel Romance',
     component: CinematicGoldTemplate,
     defaultFields: [
       { identifier: 'banner_image', value: 'https://360invites.com/themes/glanz/images/11019.jpg', type: 'image' },
@@ -72,7 +74,7 @@ export const TEMPLATE_REGISTRY: TemplateRegistryItem[] = [
   },
   {
     key: 'cosmic-template',
-    name: 'Cosmic Floral Template',
+    name: 'Cosmic Blossom',
     component: CosmicTemplate,
     defaultFields: [
       { identifier: 'background_image', value: 'https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=2000', type: 'image' },
@@ -97,6 +99,13 @@ export const TEMPLATE_REGISTRY: TemplateRegistryItem[] = [
       start_date: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString(),
     },
   },
+  ...INVITE_THEMES.map((theme) => ({
+    key: theme.key,
+    name: theme.name,
+    component: withDesign(theme.design, theme.category),
+    defaultFields: sampleFields(theme),
+    defaultEvent: sampleEvent(theme),
+  })),
 ];
 
 export const getTemplateComponent = (key: string) => {

@@ -26,11 +26,12 @@ import { DashboardContent } from 'src/layouts/dashboard';
 
 import { Iconify } from 'src/components/iconify';
 
+import { TEMPLATE_REGISTRY } from 'src/sections/events/templated';
+
 import { TemplateCard } from '../product-card';
 import { UserTableToolbar } from '../../user/user-table-toolbar';
 
 import type { TemplateProps } from '../product-table-row';
-import { TEMPLATE_REGISTRY } from 'src/sections/events/templated';
 
 type SimpleEventType = {
   id: string;

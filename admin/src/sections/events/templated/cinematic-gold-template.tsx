@@ -1,11 +1,9 @@
-import { varAlpha } from 'minimal-shared/utils';
 import React, { useState, useEffect } from 'react';
 
 import Box from '@mui/material/Box';
-import Card from '@mui/material/Card';
-import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
 import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
 
 type FieldValue = {
   field_id: string;
@@ -156,23 +154,23 @@ export function CinematicGoldTemplate({ event, fields }: Props) {
 
       {/* Bride and Groom Section */}
       <Grid container sx={{ bgcolor: '#000' }}>
-        <Grid item xs={12} md={6} sx={{ order: { xs: 1, md: 1 }, bgcolor: '#f5f5f5', color: '#000', p: { xs: 4, md: 8 }, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', height: { xs: 400, md: 500 } }}>
+        <Grid size={{ xs: 12, md: 6 }} sx={{ order: { xs: 1, md: 1 }, bgcolor: '#f5f5f5', color: '#000', p: { xs: 4, md: 8 }, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', height: { xs: 400, md: 500 } }}>
           <Typography sx={{ fontFamily: "'Dancing Script', cursive", fontSize: '4rem', mb: 1, color: '#222' }}>{spouse1}</Typography>
           <Typography variant="body2" sx={{ color: '#666', maxWidth: 300 }}>{spouse1Details}</Typography>
         </Grid>
-        <Grid item xs={12} md={6} sx={{ order: { xs: 2, md: 2 } }}>
+        <Grid size={{ xs: 12, md: 6 }} sx={{ order: { xs: 2, md: 2 } }}>
           <Box sx={{
             height: { xs: 400, md: 500 }, width: '100%',
             backgroundImage: `url(${spouse1Image})`, backgroundSize: 'cover', backgroundPosition: 'center'
           }} />
         </Grid>
-        <Grid item xs={12} md={6} sx={{ order: { xs: 4, md: 3 } }}>
+        <Grid size={{ xs: 12, md: 6 }} sx={{ order: { xs: 4, md: 3 } }}>
           <Box sx={{
             height: { xs: 400, md: 500 }, width: '100%',
             backgroundImage: `url(${spouse2Image})`, backgroundSize: 'cover', backgroundPosition: 'center'
           }} />
         </Grid>
-        <Grid item xs={12} md={6} sx={{ order: { xs: 3, md: 4 }, bgcolor: '#f5f5f5', color: '#000', p: { xs: 4, md: 8 }, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', height: { xs: 400, md: 500 } }}>
+        <Grid size={{ xs: 12, md: 6 }} sx={{ order: { xs: 3, md: 4 }, bgcolor: '#f5f5f5', color: '#000', p: { xs: 4, md: 8 }, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', textAlign: 'center', height: { xs: 400, md: 500 } }}>
           <Typography sx={{ fontFamily: "'Dancing Script', cursive", fontSize: '4rem', mb: 1, color: '#222' }}>{spouse2}</Typography>
           <Typography variant="body2" sx={{ color: '#666', maxWidth: 300 }}>{spouse2Details}</Typography>
         </Grid>
@@ -236,7 +234,7 @@ export function CinematicGoldTemplate({ event, fields }: Props) {
       }}>
         <Box component="img" src="https://360invites.com/themes/glanz/images/animations/thanks_gold.gif" alt="" sx={{ height: 140, mb: 4 }} />
         <Typography variant="h6" sx={{ color: '#fff', fontStyle: 'italic', maxWidth: 600, mx: 'auto' }}>
-          "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage."
+          &ldquo;Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.&rdquo;
         </Typography>
       </Box>
 

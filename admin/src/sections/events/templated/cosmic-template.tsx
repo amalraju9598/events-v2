@@ -1,12 +1,11 @@
-import { varAlpha } from 'minimal-shared/utils';
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 
 import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
-import Button from '@mui/material/Button';
-import IconButton from '@mui/material/IconButton';
 import Card from '@mui/material/Card';
+import Button from '@mui/material/Button';
+import Typography from '@mui/material/Typography';
+import IconButton from '@mui/material/IconButton';
 
 import { Iconify } from 'src/components/iconify';
 
@@ -92,12 +91,12 @@ export function CosmicTemplate({ event, fields }: Props) {
   const pinkAccent = '#e6739f';
 
   const navItems = [
-    { icon: <Iconify icon="solar:home-smile-bold" width={24} />, id: 'home' },
-    { icon: <Iconify icon="solar:heart-bold" width={24} />, id: 'couple' },
-    { icon: <Iconify icon="solar:map-point-bold" width={24} />, id: 'events' },
-    { icon: <Iconify icon="solar:gallery-bold" width={24} />, id: 'gallery' },
-    { icon: <Iconify icon="solar:videocamera-bold" width={24} />, id: 'video' },
-    { icon: <Iconify icon="solar:chat-square-quote-bold" width={24} />, id: 'greetings' },
+    { icon: <Iconify icon={"solar:home-smile-bold" as any} width={24} />, id: 'home' },
+    { icon: <Iconify icon={"solar:heart-bold" as any} width={24} />, id: 'couple' },
+    { icon: <Iconify icon={"solar:map-point-bold" as any} width={24} />, id: 'events' },
+    { icon: <Iconify icon={"solar:gallery-bold" as any} width={24} />, id: 'gallery' },
+    { icon: <Iconify icon={"solar:videocamera-bold" as any} width={24} />, id: 'video' },
+    { icon: <Iconify icon={"solar:chat-square-quote-bold" as any} width={24} />, id: 'greetings' },
   ];
 
   return (
@@ -115,10 +114,10 @@ export function CosmicTemplate({ event, fields }: Props) {
       {/* Fixed Top Right Controls */}
       <Box sx={{ position: 'fixed', top: 20, right: 20, zIndex: 1100, display: 'flex', gap: 1 }}>
         <IconButton onClick={toggleMusic} sx={{ bgcolor: sageGreen, color: '#fff', '&:hover': { bgcolor: '#4a7d72' }, borderRadius: 1, width: 40, height: 40 }}>
-          {isPlaying ? <Iconify icon="solar:volume-loud-bold" width={20} /> : <Iconify icon="solar:volume-cross-bold" width={20} />}
+          {isPlaying ? <Iconify icon={"solar:volume-loud-bold" as any} width={20} /> : <Iconify icon={"solar:volume-cross-bold" as any} width={20} />}
         </IconButton>
         <IconButton sx={{ bgcolor: sageGreen, color: '#fff', '&:hover': { bgcolor: '#4a7d72' }, borderRadius: 1, width: 40, height: 40 }}>
-          <Iconify icon="solar:share-bold" width={20} />
+          <Iconify icon={"solar:share-bold" as any} width={20} />
         </IconButton>
       </Box>
 
@@ -194,12 +193,12 @@ export function CosmicTemplate({ event, fields }: Props) {
       <Box id="couple" sx={{ py: 12, px: 3, textAlign: 'center', bgcolor: '#fff' }}>
         <Typography variant="h3" className="font-serif" sx={{ mb: 6, color: sageGreen }}>Happy Couples</Typography>
         <Grid container spacing={6} justifyContent="center" maxWidth="md" mx="auto">
-          <Grid item xs={12} sm={6}>
+          <Grid size={{ xs: 12, sm: 6 }}>
             <Box component="img" src={spouse1Image} sx={{ width: 250, height: 250, objectFit: 'cover', borderRadius: '50%', mb: 3, boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }} />
             <Typography variant="h4" className="font-serif" sx={{ mb: 1 }}>{spouse1}</Typography>
             <Typography variant="body2" color="text.secondary">{spouse1Details}</Typography>
           </Grid>
-          <Grid item xs={12} sm={6}>
+          <Grid size={{ xs: 12, sm: 6 }}>
             <Box component="img" src={spouse2Image} sx={{ width: 250, height: 250, objectFit: 'cover', borderRadius: '50%', mb: 3, boxShadow: '0 10px 30px rgba(0,0,0,0.1)' }} />
             <Typography variant="h4" className="font-serif" sx={{ mb: 1 }}>{spouse2}</Typography>
             <Typography variant="body2" color="text.secondary">{spouse2Details}</Typography>
@@ -212,7 +211,7 @@ export function CosmicTemplate({ event, fields }: Props) {
         <Typography variant="h3" className="font-serif" sx={{ mb: 6, color: sageGreen }}>When & Where</Typography>
         <Grid container spacing={4} justifyContent="center" maxWidth="lg" mx="auto">
           {/* Ceremony */}
-          <Grid item xs={12} md={5}>
+          <Grid size={{ xs: 12, md: 5 }}>
             <Card sx={{ p: 5, borderRadius: 3, boxShadow: '0 10px 40px rgba(0,0,0,0.05)', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               <Typography variant="h5" className="font-serif" sx={{ mb: 3 }}>Wedding Ceremony</Typography>
               <Typography variant="subtitle2" sx={{ color: pinkAccent, mb: 1, fontWeight: 700 }}>
@@ -226,7 +225,7 @@ export function CosmicTemplate({ event, fields }: Props) {
             </Card>
           </Grid>
           {/* Reception */}
-          <Grid item xs={12} md={5}>
+          <Grid size={{ xs: 12, md: 5 }}>
             <Card sx={{ p: 5, borderRadius: 3, boxShadow: '0 10px 40px rgba(0,0,0,0.05)', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
               <Typography variant="h5" className="font-serif" sx={{ mb: 3 }}>Wedding Reception</Typography>
               <Typography variant="subtitle2" sx={{ color: pinkAccent, mb: 1, fontWeight: 700 }}>

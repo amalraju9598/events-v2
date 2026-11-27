@@ -3,8 +3,8 @@ import { useState, useEffect } from 'react';
 import Box from '@mui/material/Box';
 import Card from '@mui/material/Card';
 import Grid from '@mui/material/Grid';
-import Stack from '@mui/material/Stack';
 import Chip from '@mui/material/Chip';
+import Stack from '@mui/material/Stack';
 import Dialog from '@mui/material/Dialog';
 import Button from '@mui/material/Button';
 import Divider from '@mui/material/Divider';
@@ -13,10 +13,14 @@ import Typography from '@mui/material/Typography';
 import CircularProgress from '@mui/material/CircularProgress';
 
 import { api } from 'src/utils/api-client';
+
 import { DashboardContent } from 'src/layouts/dashboard';
+
 import { Iconify } from 'src/components/iconify';
 
-import { TEMPLATE_REGISTRY, TemplateRegistryItem } from '../../events/templated';
+import { TEMPLATE_REGISTRY } from '../../events/templated';
+
+import type { TemplateRegistryItem } from '../../events/templated';
 
 type DatabaseTemplate = {
   id: string;
@@ -59,9 +63,7 @@ export function TemplatesPreviewView() {
   };
 
   // Find database templates mapped to a specific registry key
-  const getMappedTemplates = (key: string) => {
-    return dbTemplates.filter((t) => t.view_page === key);
-  };
+  const getMappedTemplates = (key: string) => dbTemplates.filter((t) => t.view_page === key);
 
   return (
     <DashboardContent>
